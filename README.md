@@ -5,7 +5,7 @@ This project compares two rule-based AI systems for classifying car acceptabilit
 
 ## Research Question
 To what extent do priority-based and weighted rule-based AI systems differ in their ability to classify car acceptability, in terms of accuracy, classification performance and interpretability?
-
+ 
 ## AI Systems
 - **Priority-based system:** Checks rules in a fixed order, and the first matching rule determines the prediction.
 - **Weighted system:** Combines the weights of all matching rules to determine the predicted class.
