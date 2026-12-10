@@ -1,0 +1,33 @@
+PRIORITY-BASED RULES (checked in this order, first match wins)
+R1: IF safety=low THEN unacc
+R2: IF persons=2 THEN unacc
+R3: IF buying=vhigh AND maint=high/vhigh THEN unacc
+R4: IF maint=vhigh AND buying=high/vhigh THEN unacc
+R5: IF safety=med AND lug_boot=small THEN unacc
+R6: IF buying=high AND maint=high THEN unacc
+R7: IF safety=high AND lug_boot=big AND persons=4/5 THEN vgood
+R8: IF safety=high AND buying=low/med AND maint=low/med AND lug_boot=big/med THEN vgood
+R9: IF safety=high AND buying=low AND maint=high/low/med AND lug_boot=big THEN vgood
+R10: IF safety=med AND lug_boot=big AND buying=low/med AND maint=low/med THEN good
+R11: IF safety=high AND lug_boot=small AND buying=low/med AND maint=low/med THEN good
+R12: IF safety=med AND lug_boot=med AND buying=low AND maint=low/med THEN good
+R13: IF safety=high/med AND persons=4/5 AND buying=high/med/vhigh AND maint=high/med THEN acc
+R14: IF safety=high/med AND persons=4/5 AND buying=low AND maint=high THEN acc
+R15: IF safety=med AND lug_boot=med AND buying=high/med THEN acc
+
+WEIGHTED RULES (all matching rules vote; weight = training confidence)
+R1 [w=1.000]: IF safety=low THEN unacc
+R2 [w=1.000]: IF persons=2 THEN unacc
+R3 [w=1.000]: IF buying=vhigh AND maint=high/vhigh THEN unacc
+R4 [w=1.000]: IF maint=vhigh AND buying=high/vhigh THEN unacc
+R5 [w=0.806]: IF safety=med AND lug_boot=small THEN unacc
+R6 [w=0.674]: IF buying=high AND maint=high THEN unacc
+R7 [w=0.308]: IF safety=high AND lug_boot=big AND persons=4/5 THEN vgood
+R8 [w=0.519]: IF safety=high AND buying=low/med AND maint=low/med AND lug_boot=big/med THEN vgood
+R9 [w=0.679]: IF safety=high AND buying=low AND maint=high/low/med AND lug_boot=big THEN vgood
+R10 [w=0.488]: IF safety=med AND lug_boot=big AND buying=low/med AND maint=low/med THEN good
+R11 [w=0.447]: IF safety=high AND lug_boot=small AND buying=low/med AND maint=low/med THEN good
+R12 [w=0.381]: IF safety=med AND lug_boot=med AND buying=low AND maint=low/med THEN good
+R13 [w=0.602]: IF safety=high/med AND persons=4/5 AND buying=high/med/vhigh AND maint=high/med THEN acc
+R14 [w=0.698]: IF safety=high/med AND persons=4/5 AND buying=low AND maint=high THEN acc
+R15 [w=0.366]: IF safety=med AND lug_boot=med AND buying=high/med THEN acc

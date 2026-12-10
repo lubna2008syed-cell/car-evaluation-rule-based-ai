@@ -1,0 +1,3 @@
+system,n_rules,avg_conditions_per_rule,avg_rules_per_explanation,default_rule_usage,train_accuracy,test_accuracy,macro_f1
+Priority-based,15,2.93,1.00,0.0723,0.8812,0.8873,0.7657
+Weighted,15,2.93,1.60,0.0723,0.8993,0.9046,0.8143
